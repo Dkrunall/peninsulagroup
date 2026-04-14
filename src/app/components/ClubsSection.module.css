@@ -1,0 +1,14 @@
+.section {
+    padding: var(--spacing-xl) var(--spacing-md);
+    background-color: #000;
+    /* Darker for clubs */
+    color: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--spacing-md);
+    max-width: 1400px;
+    margin: 0 auto;
+}

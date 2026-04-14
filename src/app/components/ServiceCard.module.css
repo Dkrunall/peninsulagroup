@@ -1,0 +1,95 @@
+.card {
+    position: relative;
+    height: 600px;
+    width: 100%;
+    overflow: hidden;
+    cursor: pointer;
+    /* Concept, implemented via hover in CSS */
+}
+
+.imageWrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s var(--ease-out-expo);
+}
+
+.card:hover .imageWrapper {
+    transform: scale(1.05);
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0) 0%,
+            rgba(0, 0, 0, 0.2) 60%,
+            rgba(0, 0, 0, 0.9) 100%);
+    transition: opacity 0.5s ease;
+}
+
+.content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: var(--spacing-md);
+    width: 100%;
+    transform: translateY(20px);
+    transition: transform 0.5s var(--ease-out-expo);
+}
+
+.card:hover .content {
+    transform: translateY(0);
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: var(--spacing-xs);
+}
+
+.description {
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.8);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s ease;
+    transition-delay: 0.1s;
+}
+
+.card:hover .description {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.link {
+    display: inline-flex;
+    align-items: center;
+    margin-top: var(--spacing-sm);
+    color: var(--color-primary);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s ease;
+    transition-delay: 0.2s;
+}
+
+.card:hover .link {
+    opacity: 1;
+    transform: translateY(0);
+}

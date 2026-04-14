@@ -1,0 +1,31 @@
+.headingWrapper {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    position: relative;
+    padding: 0 var(--spacing-md);
+}
+
+.eyebrow {
+    display: block;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    margin-bottom: var(--spacing-xs);
+    opacity: 0.9;
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: var(--color-text);
+    font-weight: 300;
+}
+
+.divider {
+    width: 60px;
+    height: 2px;
+    background-color: var(--color-accent);
+    margin: var(--spacing-md) auto 0;
+}
